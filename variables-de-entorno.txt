@@ -1,0 +1,5 @@
+# Copia esto en un archivo llamado ".env.local" dentro de frontend-prediccion-viviendas
+# (el puente remoto no permite escribir archivos .env* directamente, así que hay que
+# crearlo a mano — es solo esta línea).
+
+NEXT_PUBLIC_API_URL=https://api-prediccion-viviendas.onrender.com
