@@ -5,16 +5,20 @@ import { IconSparkle } from '../components/Icons';
 export default function Home() {
   return (
     <>
-      <section className="hero">
+      <div className="hero">
         <Image
-          src="/robot-ia.png"
-          alt=""
-          width={355}
-          height={355}
+          src="/banner-analitica.jpg"
+          alt="Programación para Analítica de Datos, IA y Machine Learning"
+          width={1825}
+          height={576}
           priority
+          sizes="100vw"
           className="hero-imagen"
         />
-        <div className="hero-contenido">
+      </div>
+
+      <main className="contenedor">
+        <section className="encabezado">
           <span className="hero-etiqueta">
             <span className="punto" />
             Modelo en producción
@@ -24,16 +28,13 @@ export default function Home() {
             Estimación generada por un modelo de machine learning entrenado con datos de la
             Región Metropolitana, servido en tiempo real mediante una API propia.
           </p>
-        </div>
-      </section>
-
-      <main className="contenedor">
-        <div className="chips-stack">
-          <span className="chip-stack">FastAPI · Render</span>
-          <span className="chip-stack">scikit-learn</span>
-          <span className="chip-stack">Next.js 15</span>
-          <span className="chip-stack">51 municipios · Región Metropolitana</span>
-        </div>
+          <div className="chips-stack">
+            <span className="chip-stack">FastAPI · Render</span>
+            <span className="chip-stack">scikit-learn</span>
+            <span className="chip-stack">Next.js 15</span>
+            <span className="chip-stack">51 municipios · Región Metropolitana</span>
+          </div>
+        </section>
 
         <PredictionForm />
 

@@ -58,45 +58,24 @@ body {
 /* ---------- Hero / banner ---------- */
 
 .hero {
-  position: relative;
   width: 100%;
-  height: 232px;
-  overflow: hidden;
+  line-height: 0;
   border-bottom: 1px solid var(--borde);
-  background: radial-gradient(ellipse 70% 90% at 78% 30%, rgba(56, 189, 248, 0.14), transparent 65%),
-    var(--bg-elevada);
+  background: var(--bg-elevada);
 }
 
 .hero-imagen {
-  position: absolute;
-  right: -16px;
-  top: -10px;
-  height: 260px;
-  width: 260px;
-  object-fit: contain;
-  opacity: 0.95;
-  filter: drop-shadow(0 0 40px rgba(56, 189, 248, 0.18));
+  width: 100%;
+  height: auto;
+  display: block;
 }
 
-@media (max-width: 560px) {
-  .hero-imagen {
-    height: 190px;
-    width: 190px;
-    top: -6px;
-  }
-}
+/* ---------- Encabezado (debajo del banner, sin superponerse) ---------- */
 
-.hero-contenido {
-  position: relative;
-  z-index: 1;
-  height: 100%;
+.encabezado {
   display: flex;
   flex-direction: column;
-  justify-content: center;
-  gap: 10px;
-  padding: 0 24px;
-  max-width: 400px;
-  margin: 0 auto 0 max(24px, calc(50% - 380px));
+  gap: 12px;
 }
 
 .hero-etiqueta {
@@ -123,20 +102,19 @@ body {
   box-shadow: 0 0 0 3px rgba(74, 222, 128, 0.25);
 }
 
-.hero h1 {
+.encabezado h1 {
   margin: 0;
-  font-size: clamp(1.4rem, 3.4vw, 2.15rem);
+  font-size: clamp(1.5rem, 3.4vw, 2.15rem);
   font-weight: 800;
   letter-spacing: -0.01em;
   color: #fff;
-  text-shadow: 0 2px 20px rgba(0, 0, 0, 0.5);
 }
 
-.hero p {
+.encabezado p {
   margin: 0;
-  max-width: 520px;
+  max-width: 560px;
   color: var(--texto-suave);
-  font-size: 0.92rem;
+  font-size: 0.94rem;
 }
 
 /* ---------- Layout general ---------- */
